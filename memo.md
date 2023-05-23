@@ -6,6 +6,8 @@
 
 ## samplerの並列処理
 
+推論時にこれを使うのはできるのだろうか
+
 - https://discuss.pytorch.org/t/distributedsampler/90205/2
     * DistributedSampler
     * DistributedEvalSampler
