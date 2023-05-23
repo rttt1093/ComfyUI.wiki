@@ -6,3 +6,6 @@
 
 ## samplerの並列処理
 
+- https://discuss.pytorch.org/t/distributedsampler/90205/2
+    * DistributedSampler
+    * DistributedEvalSampler
