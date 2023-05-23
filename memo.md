@@ -1,0 +1,8 @@
+# multi-gpu
+
+## PiPPy
+- https://github.com/rttt1093/ComfyUI/pull/2
+    * not working now
+
+## samplerの並列処理
+
